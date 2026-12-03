@@ -1,0 +1,51 @@
+MY GIT & GITHUB LEARNING JOURNEY
+IEEE NUB
+
+Throughout this course, I learned the fundamentals of Git and GitHub and how they help developers manage their projects and collaborate with others.
+
+1. Introduction to Version Control
+- Understanding what version control is.
+- Learning why developers use Git.
+- Understanding the difference between Git and GitHub.
+
+2. Git Basics
+- Installing and configuring Git.
+- Using Git through the terminal.
+- Initializing repositories using git init.
+- Checking repository status using git status.
+
+3. Working with Files
+- Adding files using git add.
+- Saving changes using git commit.
+- Viewing commit history using git log.
+- Understanding the staging area and working directory.
+
+4. GitHub Basics
+- Creating a GitHub account.
+- Creating repositories.
+- Connecting local repositories to GitHub.
+- Pushing and pulling changes.
+
+5. Branching and Merging
+- Understanding branches and why they are useful.
+- Creating and switching between branches.
+- Merging branches.
+- Understanding and resolving merge conflicts.
+
+6. Collaboration
+- Learning about Fork and Clone.
+- Understanding how developers collaborate through GitHub.
+- Working with remote repositories.
+
+7. Practical Experience
+- Practicing Git commands.
+- Exploring repository files and commit history.
+- Working with branches and merge conflicts.
+
+CONCLUSION
+
+This course helped me understand the basics of Git and GitHub and gave me practical experience in version control and collaborative development.
+
+I'm looking forward to applying these skills in future projects.
+
+IEEE NUB ❤️
